@@ -1,9 +1,10 @@
 # Flashlight mod: handover
 
-Last updated: 2026-12-24 14:20 NZ, version **0.1.7** (deployed as Flashlight.jar and **tested by the owner: all good** — one Legendary item in the creative menu with the new icon, comes off, Q toggles with the click, arm pose in first and third person, lights the sub, /flashlightshape keeps on/off). Ready for the first push to GitHub (setup_git.bat, then git push -u origin main).
+Last updated: 2026-12-24 14:50 NZ, version **0.1.8** (deployed as Flashlight.jar, not yet tested: /flashlight on|off admin only; 0.1.7 tested by the owner, all good, and pushed to GitHub).
 
 ## Versions
 
+- 0.1.8 (owner: on / off should be admin only; status and shape for players): `/flashlight on|off` was open to every player but switches the light for the whole server. SettingCommand on an open command (statusOpen, except /flashlightshape) now registers an extended permission (`registerExtendedPermission("admin")`) and refuses every word but `status` without it. `/flashlight status` and `/flashlightshape` stay open; the 14 tuning commands keep the default (admin) permission.
 - 0.1.7 (owner: 'just delete the unused stuff, dont want any unused junk'): 36 of the 67 files in Common/Characters/Animations/DEL_Flashlight weren't used by Server/Item/Animations/DEL_Flashlight.json (third person uses the one pose Hytale_Flashlight_Anim for every state except Interact; the unused ones were the per-state third-person copies plus Fall/Fall_Far/Jump/Jump_Far _FPS): removed. 31 left, all used. remove_unused_anims.bat (project root, deletes itself) took them out of the project folder.
 - 0.1.6 (owner 10:23: icon made again, 'make flashlight legendary'): Common/Icons/Items/DEL_Flashlight.png replaced with his new one (64x64), IconProperties {"Scale": 0.800000011920929, "Rotation": [90, 97, 178], "Translation": [3, 8]}; Quality Legendary on all four flashlight items (was Rare).
 - 0.1.5 (owner made the icon in the asset editor from the off model): Common/Icons/Items/DEL_Flashlight.png replaced (64x64), IconProperties (Scale 0.6, Rotation 97 / 331 / 22.5, Translation 3 / 12) on all four flashlight items.

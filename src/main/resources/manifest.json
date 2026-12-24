@@ -1,7 +1,7 @@
 {
     "Group": "DEL",
     "Name": "Flashlight",
-    "Version": "0.1.7",
+    "Version": "0.1.8",
     "Description": "A handheld flashlight whose beam really lights up the world: blocks, plants, the water's surface and creatures.",
     "Authors": [
         {

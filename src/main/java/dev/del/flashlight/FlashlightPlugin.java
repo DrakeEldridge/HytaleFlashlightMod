@@ -90,8 +90,8 @@ public final class FlashlightPlugin extends JavaPlugin {
                 return n == 0 ? "No flashlight in your hotbar to change (the shape goes with the flashlight)."
                     : "Flashlight beam: " + (pixel ? "pixel" : "square") + " (" + n + " flashlight" + (n == 1 ? "" : "s") + " swapped).";
             }));
-        // /flashlight on | off | status (status for anyone; on / off and the settings need the command permission)
-        getCommandRegistry().registerCommand(new SettingCommand("flashlight", "Flashlight light: on, off or status",
+        // 0.1.8: status for anyone; on / off (the whole server's flashlight light) for admins only
+        getCommandRegistry().registerCommand(new SettingCommand("flashlight", "Flashlight light: status (anyone), on or off (admins: for the whole server)",
             "on|off|status", "on, off or status", true, new String[]{"status", "on", "off"}, m -> {
                 if (m.equals("status")) return LitBlocks.status();
                 if (!m.equals("on") && !m.equals("off")) return "Use /flashlight on, off or status.";
@@ -237,12 +237,19 @@ public final class FlashlightPlugin extends JavaPlugin {
             if (statusOpen) requireNoPermission();
             this.arg = withRequiredArg(argName, argDescription, new Choices(options));
             this.apply = apply;
+            // 0.1.8: on an open command, every word but "status" still needs admin (this command's ".admin" permission)
+            this.adminPerm = statusOpen && !name.equals("flashlightshape") ? registerExtendedPermission("admin") : null;
         }
+        private final com.hypixel.hytale.server.core.permissions.PermissionQuery adminPerm;
 
         @Override
         protected void execute(@Nonnull CommandContext context, @Nonnull Store<EntityStore> store, @Nonnull Ref<EntityStore> ref,
                                @Nonnull PlayerRef player, @Nonnull World world) {
             String m = arg.get(context).trim().toLowerCase(Locale.ROOT);
+            if (adminPerm != null && !m.equals("status") && !context.sender().hasPermission(adminPerm)) {
+                tell(player, "Only admins can turn the flashlight light on or off for the server. /flashlight status shows how it's doing.");
+                return;
+            }
             STORE.set(store); REF.set(ref);
             try { tell(player, apply.apply(m)); }
             finally { STORE.remove(); REF.remove(); }

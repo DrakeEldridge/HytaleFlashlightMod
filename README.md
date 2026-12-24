@@ -24,7 +24,7 @@ Everything is put back when the beam leaves. What's lit is also written to `lit_
 
 ## Commands
 
-`/flashlight status | on | off` and `/flashlightshape square | pixel` (anyone). Settings (they last until the server restarts):
+`/flashlight status` and `/flashlightshape square | pixel` (anyone; the shape swaps only your own flashlights). `/flashlight on | off` (admins: switches the flashlight light for the whole server, until restart). Settings (admins; they last until the server restarts):
 
 | Command | What it does | Default |
 |---|---|---|
