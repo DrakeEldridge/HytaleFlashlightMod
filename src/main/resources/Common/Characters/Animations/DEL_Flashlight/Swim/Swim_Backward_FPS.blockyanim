@@ -1,0 +1,130 @@
+{
+ "duration": 80,
+ "holdLastKeyframe": false,
+ "nodeAnimations": {
+  "R-Forearm": {
+   "position": [],
+   "orientation": [
+    {
+     "time": 0,
+     "delta": {
+      "x": -0.34202,
+      "y": 0,
+      "z": 0,
+      "w": 0.939693
+     },
+     "interpolationType": "smooth"
+    }
+   ],
+   "shapeStretch": [],
+   "shapeVisible": [],
+   "shapeUvOffset": []
+  },
+  "R-Hand": {
+   "position": [],
+   "orientation": [
+    {
+     "time": 0,
+     "delta": {
+      "x": 0.753049,
+      "y": -0.211739,
+      "z": 0.05879,
+      "w": 0.620184
+     },
+     "interpolationType": "smooth"
+    },
+    {
+     "time": 30,
+     "delta": {
+      "x": 0.729205,
+      "y": -0.232162,
+      "z": 0.011138,
+      "w": 0.643611
+     },
+     "interpolationType": "smooth"
+    },
+    {
+     "time": 45,
+     "delta": {
+      "x": 0.735055,
+      "y": -0.204003,
+      "z": 0.06752,
+      "w": 0.643054
+     },
+     "interpolationType": "smooth"
+    },
+    {
+     "time": 60,
+     "delta": {
+      "x": 0.746087,
+      "y": -0.250466,
+      "z": 0.015517,
+      "w": 0.616749
+     },
+     "interpolationType": "smooth"
+    }
+   ],
+   "shapeStretch": [],
+   "shapeVisible": [],
+   "shapeUvOffset": []
+  },
+  "R-Arm": {
+   "position": [
+    {
+     "time": 0,
+     "delta": {
+      "x": -33,
+      "y": -32,
+      "z": 54
+     },
+     "interpolationType": "smooth"
+    },
+    {
+     "time": 40,
+     "delta": {
+      "x": -33,
+      "y": -32,
+      "z": 48
+     },
+     "interpolationType": "smooth"
+    }
+   ],
+   "orientation": [
+    {
+     "time": 0,
+     "delta": {
+      "x": -0.501116,
+      "y": 0.182813,
+      "z": -0.12193,
+      "w": 0.837015
+     },
+     "interpolationType": "smooth"
+    },
+    {
+     "time": 30,
+     "delta": {
+      "x": -0.470606,
+      "y": 0.218693,
+      "z": -0.084489,
+      "w": 0.850626
+     },
+     "interpolationType": "smooth"
+    },
+    {
+     "time": 50,
+     "delta": {
+      "x": -0.476683,
+      "y": 0.173342,
+      "z": -0.130116,
+      "w": 0.851937
+     },
+     "interpolationType": "smooth"
+    }
+   ],
+   "shapeStretch": [],
+   "shapeVisible": [],
+   "shapeUvOffset": []
+  }
+ },
+ "formatVersion": 1
+}

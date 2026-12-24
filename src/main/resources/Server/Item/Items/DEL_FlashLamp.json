@@ -1,0 +1,17 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.DEL_FlashLamp.name"
+  },
+  "Categories": [],
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Empty",
+    "Opacity": "Transparent",
+    "Light": {
+      "Color": "#fff"
+    },
+    "HitboxType": "DEL_FlashNoHitbox",
+    "InteractionHitboxType": "DEL_FlashNoHitbox"
+  },
+  "Variant": true
+}

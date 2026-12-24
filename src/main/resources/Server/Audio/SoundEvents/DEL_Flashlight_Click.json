@@ -1,0 +1,12 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/DEL_Flashlight/Flashlight_Click.ogg"
+      ]
+    }
+  ],
+  "Volume": 0,
+  "StartAttenuationDistance": 2,
+  "MaxDistance": 16
+}

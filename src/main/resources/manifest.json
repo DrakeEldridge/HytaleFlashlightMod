@@ -1,0 +1,18 @@
+{
+    "Group": "DEL",
+    "Name": "Flashlight",
+    "Version": "0.1.7",
+    "Description": "A handheld flashlight whose beam really lights up the world: blocks, plants, the water's surface and creatures.",
+    "Authors": [
+        {
+            "Name": "DEL"
+        }
+    ],
+    "Website": "https://github.com/DrakeEldridge/HytaleFlashlightMod",
+    "ServerVersion": "*",
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "DisabledByDefault": false,
+    "Main": "dev.del.flashlight.FlashlightPlugin",
+    "IncludesAssetPack": true
+}

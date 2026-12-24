@@ -1,0 +1,26 @@
+# Build output
+build/
+dist/
+*.class
+
+# The server jar is Hytale's, not ours (build.bat finds it in your install)
+libs/HytaleServer.jar
+libs/Assets.zip
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+out/
+bin/
+
+# OS / temp
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+
+# The template project the owner kept here for reference (not part of this mod)
+hytale-template-plugin-main/

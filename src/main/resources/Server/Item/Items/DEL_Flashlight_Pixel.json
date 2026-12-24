@@ -1,0 +1,27 @@
+{
+ "TranslationProperties": {
+  "Name": "server.items.DEL_Flashlight.name",
+  "Description": "server.items.DEL_Flashlight.description"
+ },
+ "Icon": "Icons/Items/DEL_Flashlight.png",
+ "IconProperties": {
+  "Scale": 0.800000011920929,
+  "Rotation": [
+   90,
+   97,
+   178
+  ],
+  "Translation": [
+   3,
+   8
+  ]
+ },
+ "Model": "Items/Flashlight/Flashlight_Pixel_Off.blockymodel",
+ "Texture": "Items/Flashlight/Flashlight_Pixel_Texture.png",
+ "PlayerAnimationsId": "DEL_Flashlight",
+ "Quality": "Legendary",
+ "MaxStack": 1,
+ "Categories": [],
+ "DropOnDeath": false,
+ "Variant": true
+}

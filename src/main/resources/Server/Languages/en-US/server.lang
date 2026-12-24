@@ -1,0 +1,5 @@
+items.DEL_Flashlight.name = Flashlight
+items.DEL_Flashlight.description = Hold it and point: its beam lights up the blocks, plants, water and creatures it shines on. Q switches it on and off.
+items.DEL_FlashLamp.name = Flashlight Light (invisible)
+flashlight.input.Toggle.name = Flashlight: on / off
+flashlight.input.Toggle.description = While holding the flashlight: switch it on or off.
